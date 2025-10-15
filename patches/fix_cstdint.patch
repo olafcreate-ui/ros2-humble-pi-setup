@@ -1,0 +1,4 @@
+--- a/src/geometry_msgs/msg/vector3.cpp
++++ b/src/geometry_msgs/msg/vector3.cpp
+@@
++#include <cstdint>

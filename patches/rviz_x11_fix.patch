@@ -1,0 +1,4 @@
+--- a/src/rviz2/CMakeLists.txt
++++ b/src/rviz2/CMakeLists.txt
+@@
++set(ENV{QT_QPA_PLATFORM} xcb)
